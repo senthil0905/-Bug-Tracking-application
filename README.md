@@ -108,7 +108,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Senthil Kumar** — [GitHub](https://github.com/senthil0905)
+**Senthil P** — [GitHub](https://github.com/senthil0905)
 
 ---
 
